@@ -1,0 +1,24 @@
+Parzyste, nieparzyste
+Limit pamięci: 64 MB
+Dane jest  () liczb całkowitych z zakresu . Napisz program, który dla każdej z liczb wypisze, czy jest ona parzysta, czy nieparzysta.
+
+Wejście
+W pierwszej linii wejścia znajduje się liczba . Dalej następuje  linii zawierających liczby , po jednej w linii.
+
+Wyjście
+Program powinien wypisać dokładnie  wierszy. W -tym wierszu powinno się znaleźć jedno słowo: parzysta (jeśli  jest parzysta) lub nieparzysta (jeśli  jest nieparzysta), pisane małymi literami.
+
+Przykład
+Dla danych wejściowych:
+
+4
+5
+1
+8
+23
+poprawną odpowiedzią jest:
+
+nieparzysta
+nieparzysta
+parzysta
+nieparzysta

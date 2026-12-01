@@ -1,0 +1,25 @@
+Po schodach możesz wchodzić o co 1 schodek lub co 2 schodki. Na ile sposobów możesz wejść na n-ty
+schodek?
+Wejście
+W pierwszej i jedynej linii wejścia znajdują się n oznaczająca numer schodka na który chcesz wejść, 1 ≤ n
+≤ 106
+.
+Wyjście
+Twój program powinien wypisać jedną liczbę – na ile sposobów możesz wejść na n-ty schodek? Wartość
+podaj jako resztę z dzielenia przez 109
+ +7.
+Przykład 1
+Wejście
+4
+Wyjście
+5
+Przykład 2
+Wejście
+2
+Wyjście
+2
+Przykład 3
+Wejście
+0
+Wyjście
+1 
