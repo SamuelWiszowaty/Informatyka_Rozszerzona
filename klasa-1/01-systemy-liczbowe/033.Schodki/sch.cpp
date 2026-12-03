@@ -1,9 +1,9 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-long long dp[1000010];
+long long M = 1000000007;
+long long a = 1, b = 1, c;
 int n;
-
 
 int main() {
     ios_base::sync_with_stdio(false);
@@ -11,13 +11,11 @@ int main() {
     cout.tie(0);
 
     cin >> n;
-    dp[0] = 1;
-    dp[1] = 1;
-
     for (int i = 2; i <= n; i++) {
-        dp[i] = dp[i - 1] + dp[i - 2];
+        c = (a + b) % M;
+        a = b;
+        b = c;
     }
 
-    cout << dp[n] << endl;
+    cout << b << endl;
 }
-// to zadanie nie jest idealne, na duzych liczbach
